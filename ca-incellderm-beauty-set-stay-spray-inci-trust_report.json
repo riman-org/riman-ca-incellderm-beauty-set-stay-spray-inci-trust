@@ -863,5 +863,9 @@
       ],
       "conclusion": "Cette étude démontre que, bien que le Beauty Set & Stay Makeup Spray d'INCELLDERM excelle en performance physique, notamment sa stabilité de nanoémulsion dans les environnements à haute humidité, il fait face à des défis importants en matière de confiance réglementaire et de transparence des ingrédients. Le faible NPS (-17,5) découle principalement de l'incertitude des consommateurs concernant l'origine des botaniques spécialisés comme la Feuille de BYoungPool Géante et de la perception d'un manque de validation réglementaire explicite sur l'emballage. Bien que les parties prenantes B2B montrent une acceptation plus élevée, le marché C-End plus large reste hésitant en raison de récits de chaîne d'approvisionnement opaques. Les recommandations stratégiques incluent l'amélioration immédiate des divulgations sur l'emballage, l'inclusion des numéros de notification CNF et l'exploitation des certifications tierces pour valider les affirmations de sécurité. En comblant le fossé entre la supériorité technique de la formulation et la communication réglementaire transparente, INCELLDERM peut élever la confiance des consommateurs et améliorer la pénétration du marché dans le secteur cosmétique rigoureux du Canada."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
